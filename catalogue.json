@@ -3,21 +3,6 @@
   "updated_at": "2023-10-23T14:15:04.227Z",
   "modules": [
     {
-      "description": "TΞꓘN01R - A set of nodes to send push-notification from Teknoir Platform.",
-      "keywords": [
-        "node-red",
-        "teknoir",
-        "notifications"
-      ],
-      "types": [
-        "notifications"
-      ],
-      "updated_at": "2023-09-26T13:47:53.251Z",
-      "id": "node-red-teknoir-push-notifications",
-      "version": "teknoir/node-red-teknoir-push-notifications#main",
-      "url": "https://github.com/teknoir/node-red-teknoir-push-notifications"
-    },
-    {
       "description": "TΞꓘN01R - A set of nodes to connect Label Studio in interesting ways.",
       "keywords": [
         "node-red",
